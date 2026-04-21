@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Flush Golf Club",
+    "slug": "flush-golf-club",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0907"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.flushgolfclub.app"
+    },
+    "android": {
+      "package": "com.flushgolfclub.app"
+    },
+    "plugins": []
+  }
+}
